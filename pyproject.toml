@@ -1,0 +1,20 @@
+[project]
+name = "weekend_planner"
+version = "0.1.0"
+description = "Singapore Weekend Planner with AgentCore memory"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "bedrock-agentcore>=1.11.0",
+    "boto3>=1.42.42",
+    "crewai[tools]>=1.10.1",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.50.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
