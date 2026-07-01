@@ -4,7 +4,7 @@ import json
 import re
 
 # ── Config ─────────────────────────────────────────────────────────────────────
-AGENT_RUNTIME_ARN = "arn:aws:bedrock-agentcore:us-east-1:808658323399:runtime/weekend_planner_agent-Qqadl320Ti"
+AGENT_RUNTIME_ARN = "<>"
 AWS_REGION = "us-east-1"
 
 
